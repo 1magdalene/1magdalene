@@ -40,6 +40,7 @@ const magdalene = {
 - **Hakika**: a health tracker for blood pressure, heart rate, weight and more, with a USSD feature so people without smartphones aren't left out
 - **Amana**: a hospital staff access and IT asset request system that flags stale access. Yes, it's a system that nags people about forgotten permissions.
 - **Portfolio site**: a website about my websites
+- **Loma Africa**: a mobile app for Loma Africa Catering where clients book catering services and chefs manage incoming orders, with an admin view for assigning chefs.
 
 #### `// links`
 
